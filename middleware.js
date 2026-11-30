@@ -5,7 +5,7 @@ import { ACCESO } from './lib/acceso-config.js';
 import { verify, cookie, kv, hasKV, NS } from './lib/acceso.js';
 
 export const config = {
-  matcher: ['/((?!acceso|api|favicon\\.ico|robots\\.txt|propuesta\\.html|rumikuna\\-presupuesto\\.html|brinox\\.html|brinox\\-site\\-thumb\\.jpg|pernod\\-ricard\\.html|sembrasol\\.html|wtf\\-ai\\-first\\-2026\\.html|wtf\\-propuesta\\-2026\\.html|wtf\\-propuesta\\-pipona\\.html|wtf\\-credenciales\\-slides).*)'],   // la escribe agregar_capa.py: Vercel la lee como texto fijo, no puede venir de ACCESO
+  matcher: ['/((?!acceso|api|favicon\\.ico|robots\\.txt|propuesta\\.html|rumikuna\\-presupuesto\\.html|presupuesto\\-wtf\\.html|brinox\\.html|brinox\\-site\\-thumb\\.jpg|pernod\\-ricard\\.html|sembrasol\\.html|wtf\\-ai\\-first\\-2026\\.html|wtf\\-propuesta\\-2026\\.html|wtf\\-propuesta\\-pipona\\.html|wtf\\-credenciales\\-slides).*)'],   // la escribe agregar_capa.py: Vercel la lee como texto fijo, no puede venir de ACCESO
 };
 
 const MOBILE = /iPhone|iPod|Android.*Mobile|Mobile.*Firefox|Windows Phone/i;
