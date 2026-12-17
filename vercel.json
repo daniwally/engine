@@ -16,6 +16,11 @@
       "source": "/presupuesto-wtf.html",
       "destination": "https://presupuesto.wtf-agency.works/",
       "permanent": false
+    },
+    {
+      "source": "/wtf-propuesta-2026.html",
+      "destination": "https://presupuesto.wtf-agency.works/",
+      "permanent": false
     }
   ]
 }
