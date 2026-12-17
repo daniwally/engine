@@ -6,6 +6,16 @@
       "source": "/acceso",
       "destination": "/acceso/",
       "permanent": true
+    },
+    {
+      "source": "/propuesta.html",
+      "destination": "https://presupuesto.wtf-agency.works/",
+      "permanent": false
+    },
+    {
+      "source": "/presupuesto-wtf.html",
+      "destination": "https://presupuesto.wtf-agency.works/",
+      "permanent": false
     }
   ]
 }
